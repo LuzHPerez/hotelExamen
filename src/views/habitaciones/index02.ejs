@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habitaciones</title>
+    <!-- Acá va el CSS para que todo se vea bonito -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <!-- Título principal de la página -->
+    <h1>Habitaciones</h1>
+    <!-- Botón para ir a crear una nueva habitación -->
+    <a href="/habitaciones/create02">Crear Nuevo Habitación</a>
+    <ul>
+        <!-- Acá se listan todas las habitaciones que hay, una por una -->
+        <% habitaciones.forEach (habitacion => { %>
+            <!-- Cada habitación es un link que te lleva a su detalle -->
+            <a href="/habitaciones/<%= habitacion.id %>"> 
+                <li><%= habitacion.noHabitacion %></li>
+            </a>
+        <% });%>
+    </ul>
+</body>
+</html>

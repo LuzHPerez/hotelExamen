@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generar habitacion</title>
+    <!-- El CSS para que no se vea todo aburrido -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <!-- Título para que se sepa donde se esta -->
+    <h1>Crear Nueva habitacion</h1>
+    <!-- Formulario para poner el nombre de la nueva habitación -->
+    <form action="/habitaciones" method = "POST">
+        <!-- Etiqueta para el input, así sabes qué escribir -->
+        <label for="noHabitacion">Nombre de la habitación</label>
+        <!-- Acá escribes el nombre de la habitación -->
+        <input type="text" id="noHabitacion" name="noHabitacion" required>
+        <!-- Botón para crear la habitación nueva -->
+        <button type="submit">Crear</button>
+    </form>
+</body>
+</html>
